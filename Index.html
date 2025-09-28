@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>📚 Smart Study Planner</h1>
+    <p>Organize your study goals with reminders & progress tracking</p>
+  </header>
+
+  <!-- Task Input -->
+  <section class="task-input">
+    <input type="text" id="task" placeholder="Enter study task...">
+    <input type="date" id="deadline">
+    <button id="addTask">➕ Add Task</button>
+  </section>
+
+  <!-- Progress -->
+  <section class="progress">
+    <p>Progress</p>
+    <div class="progress-bar">
+      <span id="progress-fill"></span>
+    </div>
+    <p id="progress-text">0% Completed</p>
+  </section>
+
+  <!-- Task List -->
+  <section class="task-list">
+    <h2>📅 Your Tasks</h2>
+    <ul id="tasks"></ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Smart Study Planner</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

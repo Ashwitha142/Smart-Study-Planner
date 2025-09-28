@@ -1,0 +1,70 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #c5a1ec, #2575fc);
+  color: #fff; min-height: 100vh;
+  display: flex; flex-direction: column; align-items: center;
+  padding: 20px;
+}
+
+/* Header */
+header { text-align: center; margin-bottom: 20px; }
+header h1 { font-size: 2.2rem; margin-bottom: 5px; }
+header p { font-size: 1rem; opacity: 0.9; }
+
+/* Task Input */
+.task-input {
+  display: flex; gap: 10px; margin-bottom: 20px;
+  flex-wrap: wrap; justify-content: center;
+}
+.task-input input, .task-input button {
+  padding: 10px; border: none; border-radius: 8px; font-size: 1rem;
+}
+.task-input input[type="text"] { width: 200px; }
+.task-input input[type="date"] { background: #fff; color: #333; }
+.task-input button {
+  background: #ff9800; color: #fff; cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+.task-input button:hover { background: #e68900; transform: scale(1.05); }
+
+/* Progress */
+.progress { text-align: center; margin-bottom: 20px; }
+.progress-bar {
+  width: 300px; height: 20px; background: rgba(255,255,255,0.3);
+  border-radius: 20px; overflow: hidden; margin: 10px auto;
+}
+.progress-bar span {
+  display: block; height: 100%; width: 0%; background: #00ff88;
+  border-radius: 20px; transition: width 0.5s ease-in-out;
+}
+#progress-text { margin-top: 5px; }
+
+/* Task List */
+.task-list {
+  background: rgba(0,0,0,0.3); padding: 20px;
+  border-radius: 15px; width: 100%; max-width: 500px;
+}
+.task-list h2 { text-align: center; margin-bottom: 15px; }
+.task-list ul { list-style: none; }
+
+.task {
+  background: #fff; color: #333;
+  padding: 10px; border-radius: 10px;
+  margin-bottom: 10px; display: flex;
+  justify-content: space-between; align-items: center;
+  transition: transform 0.2s;
+}
+.task:hover { transform: scale(1.02); }
+
+.task span { font-weight: bold; }
+.deadline { font-size: 0.8rem; color: #444; }
+
+.actions button {
+  margin-left: 5px; padding: 5px 10px;
+  border: none; border-radius: 6px; cursor: pointer;
+  font-size: 0.9rem;
+}
+.complete { background: #4caf50; color: white; }
+.delete { background: #f44336; color: white; }
